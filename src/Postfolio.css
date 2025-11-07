@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0a0014, #1a002b, #32004b);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.portfolio {
+  min-height: 100vh;
+  padding: 60px 5%;
+  position: relative;
+}
+
+.portfolio::before,
+.portfolio::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #a855f7 20%, transparent 70%);
+  filter: blur(120px);
+  z-index: 0;
+}
+
+.portfolio::before {
+  top: -50px;
+  left: -50px;
+}
+
+.portfolio::after {
+  bottom: -50px;
+  right: -50px;
+}
+
+.portfolio-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #d946ef, #9333ea, #4f46e5);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 60px;
+  z-index: 2;
+  position: relative;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+.project-card {
+  background: rgba(30, 30, 40, 0.6);
+  border: 1px solid rgba(147, 51, 234, 0.3);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.2);
+  transition: 0.4s ease;
+  backdrop-filter: blur(10px);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.5);
+  border-color: rgba(236, 72, 153, 0.7);
+}
+
+.project-title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #c084fc;
+}
+
+.project-desc {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #e2e8f0;
+}
+
+.project-points {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 0.9rem;
+  color: #bfbfd2;
+  margin-bottom: 15px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.project-tech span {
+  background: rgba(147, 51, 234, 0.2);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #e9d5ff;
+  border: 1px solid rgba(147, 51, 234, 0.4);
+  transition: 0.2s ease;
+}
+
+.project-tech span:hover {
+  background: rgba(236, 72, 153, 0.3);
+}
+
+.project-links {
+  display: flex;
+  justify-content: space-between;
+}
+
+.project-links a {
+  text-decoration: none;
+  background: linear-gradient(90deg, #9333ea, #ec4899);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  background: linear-gradient(90deg, #ec4899, #9333ea);
+  box-shadow: 0 0 10px rgba(236, 72, 153, 0.6);
+}
+.credential-box{
+  margin: 14px 0;
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(200,160,255,0.08);
+  box-shadow: 0 6px 18px rgba(150,80,250,0.06);
+}
+
+.credential-box .cred-title{
+  font-weight: 700;
+  color: #e9d5ff;
+  margin-bottom: 8px;
+}
+
+.credential-box ul{
+  margin: 0;
+  padding-left: 18px;
+  color: #d6c6ff;
+  font-size: 0.95rem;
+}
+
+.credential-box .cred-note{
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #c6b0ff;
+}
+.portfolio {
+  padding-top: 0; /* ensures no top padding */
+}
+
+.portfolio-title {
+  margin-top: 0;   /* remove top margin */
+  padding-top: 10px;
+}
+
+.no-margin {
+  margin-top: 0 !important;
+}
